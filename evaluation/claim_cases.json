@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s1",
+    "expected": "supported",
+    "claim": "The experiment used 120 participants.",
+    "passages": [
+      {
+        "text": "The experiment enrolled 120 participants."
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "expected": "supported",
+    "claim": "The method retrieves documents before generating an answer.",
+    "passages": [
+      {
+        "text": "The method first retrieves documents and then generates an answer."
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "expected": "supported",
+    "claim": "The median latency was 240 milliseconds.",
+    "passages": [
+      {
+        "text": "The median latency was 240 milliseconds across the test queries."
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "expected": "contradicted",
+    "claim": "The experiment used 200 participants.",
+    "passages": [
+      {
+        "text": "The experiment enrolled 120 participants in total."
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "expected": "contradicted",
+    "claim": "The method generates an answer before retrieving documents.",
+    "passages": [
+      {
+        "text": "The method retrieves documents before generating any answer."
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "expected": "contradicted",
+    "claim": "The median latency was 500 milliseconds.",
+    "passages": [
+      {
+        "text": "The median latency was 240 milliseconds across the test queries."
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "expected": "insufficient",
+    "claim": "The method works better in every language.",
+    "passages": [
+      {
+        "text": "The method was evaluated on English documents only."
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "expected": "insufficient",
+    "claim": "The system reduces deployment costs by 30%.",
+    "passages": [
+      {
+        "text": "The study measured answer accuracy on a held out dataset."
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "expected": "insufficient",
+    "claim": "The method outperforms all competing systems.",
+    "passages": [
+      {
+        "text": "The method was compared with one baseline on a small dataset."
+      }
+    ]
+  }
+]

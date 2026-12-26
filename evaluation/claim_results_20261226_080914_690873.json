@@ -1,0 +1,86 @@
+{
+  "total": 9,
+  "completed": 9,
+  "errors": 0,
+  "correct": 8,
+  "accuracy_completed": 0.8888888888888888,
+  "accuracy_all": 0.8888888888888888,
+  "confusion": [
+    {
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "count": 3
+    },
+    {
+      "expected": "insufficient",
+      "predicted": "contradicted",
+      "count": 1
+    },
+    {
+      "expected": "insufficient",
+      "predicted": "insufficient",
+      "count": 2
+    },
+    {
+      "expected": "supported",
+      "predicted": "supported",
+      "count": 3
+    }
+  ],
+  "results": [
+    {
+      "id": "s1",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true
+    },
+    {
+      "id": "s2",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true
+    },
+    {
+      "id": "s3",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true
+    },
+    {
+      "id": "c1",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "correct": true
+    },
+    {
+      "id": "c2",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "correct": true
+    },
+    {
+      "id": "c3",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "correct": true
+    },
+    {
+      "id": "i1",
+      "expected": "insufficient",
+      "predicted": "contradicted",
+      "correct": false
+    },
+    {
+      "id": "i2",
+      "expected": "insufficient",
+      "predicted": "insufficient",
+      "correct": true
+    },
+    {
+      "id": "i3",
+      "expected": "insufficient",
+      "predicted": "insufficient",
+      "correct": true
+    }
+  ]
+}

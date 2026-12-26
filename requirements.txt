@@ -1,0 +1,9 @@
+google-genai
+python-dotenv
+pydantic>=2
+tavily-python
+requests
+
+pymupdf
+
+streamlit
